@@ -1,0 +1,9 @@
+# uosc 主菜单入口。没有 uosc 时也可通过按键直接调用下方功能。
+D script-binding danmaku/menu                         #! 弹幕
+
+# 可选快捷键。
+Ctrl+d script-binding danmaku/browse                  #! 弹幕 > 选择文件
+Ctrl+RIGHT script-binding danmaku/delay-forward       #! 弹幕 > 延迟 +0.5 秒
+Ctrl+LEFT script-binding danmaku/delay-backward       #! 弹幕 > 延迟 -0.5 秒
+Ctrl+Shift+d script-binding danmaku/toggle             #! 弹幕 > 显示/隐藏
+
